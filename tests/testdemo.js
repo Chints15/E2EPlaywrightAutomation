@@ -1,0 +1,10 @@
+"use strict";
+let message2 = "Hello";
+message2 = "bye";
+let age2 = 20;
+let isActive1 = false;
+let tst1 = [1, 3, 5];
+let data1 = "any value";
+data1 = 42;
+console.log(age2);
+console.log(data1);
